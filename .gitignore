@@ -1,0 +1,20 @@
+
+# Maven és fordítás
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Naplófájlok
+*.log
+
+# H2 adatbázis
+data/
+*.mv.db
+*.trace.db
+
+# Operációs rendszer
+.DS_Store
+Thumbs.db
